@@ -95,7 +95,7 @@ export const coursework = [
   { area: "Artificial Intelligence", courses: ["Artificial Intelligence", "Deep Learning", "Natural Language Processing", "Introduction to Data Science" , "Machine Learning Principles"] },
   {
     area: "Mathematics",
-    courses: ["Calculus I–III", "Linear Algebra", "Differential Equations", "Probability & Statistics", "Numerical Computing & Analysis" , "Dynamic Models of Biology" , "Combinatorial Theory"],
+    courses: ["Calculus I–III", "Linear Algebra", "Elementary Differential Equations", "Statistical Inference & Probability", "Linear Optimization" , "Numerical Computing & Analysis" , "Dynamic Models of Biology" , "Combinatorial Theory"],
   },
   { area: "Systems", courses: ["Computer Architecture", "Operating Systems", "Cryptography & Cybersecurity", "Database Systems"] },
 ];
