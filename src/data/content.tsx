@@ -91,13 +91,13 @@ export const experience: ExperienceItem[] = [
 ];
 
 export const coursework = [
-  { area: "Algorithms & Theory", courses: ["Data Structures", "Discrete Structures I–II", "Design & Analysis of Algorithms"] },
-  { area: "Artificial Intelligence", courses: ["Artificial Intelligence", "Deep Learning", "Natural Language Processing", "Introduction to Data Science" , "Machine Learning Principles"] },
+  { area: "Core Computer Science", courses: ["Introduction to Computer Science", "Data Structures", "Discrete Structures I–II", "Design & Analysis of Algorithms" , "Computer Architecture" ] },
+  { area: "AI/ML/DS", courses: ["Artificial Intelligence", "Deep Learning", "Natural Language Processing", "Introduction to Data Science" , "Machine Learning Principles" , "Data Management for Data Science"] },
   {
     area: "Mathematics",
     courses: ["Calculus I–III", "Linear Algebra", "Elementary Differential Equations", "Statistical Inference & Probability", "Linear Optimization" , "Numerical Computing & Analysis" , "Dynamic Models of Biology" , "Combinatorial Theory"],
   },
-  { area: "Systems", courses: ["Computer Architecture", "Operating Systems", "Cryptography & Cybersecurity", "Database Systems"] },
+  { area: "Systems", courses: ["Operating Systems", "Cryptography & Cybersecurity", "Database Systems"] },
 ];
 
 /* ───────────────────────── Research ───────────────────────── */
