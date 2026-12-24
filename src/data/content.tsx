@@ -92,10 +92,10 @@ export const experience: ExperienceItem[] = [
 
 export const coursework = [
   { area: "Algorithms & Theory", courses: ["Data Structures", "Discrete Structures I–II", "Design & Analysis of Algorithms"] },
-  { area: "Artificial Intelligence", courses: ["Artificial Intelligence", "Deep Learning", "Natural Language Processing", "Data Science"] },
+  { area: "Artificial Intelligence", courses: ["Artificial Intelligence", "Deep Learning", "Natural Language Processing", "Introduction to Data Science" , "Machine Learning Principles"] },
   {
     area: "Mathematics",
-    courses: ["Calculus I–III", "Linear Algebra", "Differential Equations", "Probability & Statistics", "Numerical Computing & Analysis"],
+    courses: ["Calculus I–III", "Linear Algebra", "Differential Equations", "Probability & Statistics", "Numerical Computing & Analysis" , "Dynamic Models of Biology" , "Combinatorial Theory"],
   },
   { area: "Systems", courses: ["Computer Architecture", "Operating Systems", "Cryptography & Cybersecurity", "Database Systems"] },
 ];
